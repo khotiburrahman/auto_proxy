@@ -5,7 +5,6 @@ const NAUTICA_URL = "https://raw.githubusercontent.com/FoolVPN-ID/Nautica/refs/h
 const TIMEOUT = 4000; // 4 detik batas toleransi respons proxy
 const TEST_TARGET = "https://www.cloudflare.com/cdn-cgi/trace";
 
-
 async function checkProxy(ip, port, country, org) {
   return new Promise((resolve) => {
     const startTime = Date.now();
